@@ -1,3 +1,5 @@
+//THIS COMMENT IS FOR LEARNING GIT
+
 using EmployeeManagmentSystem.Data;
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
